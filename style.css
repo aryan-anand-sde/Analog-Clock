@@ -1,0 +1,55 @@
+* {
+  background-color: lightgoldenrodyellow;
+}
+
+#clock {
+  width: 50vw;
+  height: 50vw;
+  margin: auto;
+  background-image: url(./Clock.png);
+  background-size: 100%;
+  position: relative;
+}
+
+.dot {
+  height: 3vw;
+  width: 3vw;
+  background-color: black;
+  border-radius: 50%;
+  display: inline-block;
+  position: absolute;
+  top: 47%;
+  left: 47%;
+  z-index: 10;
+}
+
+#hour,
+#minute,
+#second {
+  position: absolute;
+  background-color: black;
+  border-radius: 9px;
+  transform-origin: bottom center;
+}
+
+#hour {
+  width: 2%;
+  height: 25%;
+  top: 25%;
+  left: 49%;
+  background-color: black;
+}
+#minute {
+  width: 2%;
+  height: 30%;
+  top: 20%;
+  left: 49%;
+  background-color: gray;
+}
+#second {
+  width: 1%;
+  height: 35%;
+  top: 15%;
+  left: 49.5%;
+  background-color: lightgray;
+}
